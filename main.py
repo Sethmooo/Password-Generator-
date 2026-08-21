@@ -4,28 +4,6 @@ from random import sample
 import string
 
 
-'''def file_creation():
-    file_name = 'Password Storage 6900.txt'
-
-    default = "Used For: "
-
-    try:
-        with open(file_name, 'a') as file:
-            file.write(default)
-            if file_name:
-                print("Adding to exisiting file")
-            else:
-                print("File created")
-    except FileNotFoundError:
-        print("Can't find the file my guy. The path is invaild or inaccessible")
-    except PermissionError:
-        print("Don't have permission to do that bud")
-    except Exception as e:
-        print("OH NO SOMETHING WENT WRONG ", e)
-
-    return file_name'''
-
-
 def user_created_password():
 
     user_password = []
